@@ -11,7 +11,7 @@ def main() -> None:
     print("=== Cyber Archives Recovery ===")
     print(f"Acessing file '{filename}'")
 
-    file: Optional[IO[str]] = None
+    file: typing.Optional[typing.IO[str]] = None
     try:
         file = open(filename, 'r')
     except OSError as error:
