@@ -4,7 +4,7 @@ import typing
 
 def main() -> None:
     if len(sys.argv) != 2:
-        print("Usage: ft_stream_management.py <file>", file=sys.stderr)
+        print("Usage: ft_stream_management.py <file>")
         return
 
     filename = sys.argv[1]
